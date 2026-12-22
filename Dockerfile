@@ -16,7 +16,7 @@
 # compiler. Node and npm only run the tests and the linter, which still need
 # the TypeScript 6 JS API. Nothing from npm ships.
 
-FROM node:26.12.0-bookworm-slim@sha256:742a0fe7320e09e0321222b68165e6ac731d30470e7ea7f98f9bfc3a6e1034fe AS node
+FROM node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f AS node
 FROM golang:1.27.4-bookworm@sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea AS go
 
 # --- npm toolchain: tests and lint only ---------------------------------------
