@@ -2,8 +2,8 @@ module.exports = {
     // Project root is the repository, so coverage can be collected from src/
     rootDir: '..',
 
-    // Test environment
-    testEnvironment: 'jsdom',
+    // Test environment: jsdom, at the version package.json pins
+    testEnvironment: '<rootDir>/tests/jsdom-environment.js',
 
     // Test files (TypeScript sources are pulled in via require() from the
     // .test.js files and transformed by ts-jest)
