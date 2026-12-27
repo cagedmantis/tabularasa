@@ -17,7 +17,7 @@
 # the TypeScript 6 JS API. Nothing from npm ships.
 
 FROM node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f AS node
-FROM golang:1.27.4-bookworm@sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea AS go
+FROM golang:1.27.5-bookworm@sha256:d545147393d9f53226bb60624f0f53a6173493c9d3eb456ec800e15b9152036e AS go
 
 # --- npm toolchain: tests and lint only ---------------------------------------
 FROM node AS deps
